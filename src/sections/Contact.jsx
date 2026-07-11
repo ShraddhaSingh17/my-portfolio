@@ -27,14 +27,14 @@ function Contact() {
                         transition={{ duration: 0.7 }}
                         viewport={{ once: true }}>
                         <h3 className="text-2xl font-semibold mb-4">
-                            Let’s work together
+                            Let’s Connect
                         </h3>
 
                         <p className="text-gray-400 mb-6 leading-relaxed">
-                            I’m currently looking for internship opportunities
-                            in frontend development and ServiceNow roles. Feel
-                            free to reach out for collaborations or
-                            opportunities.
+                            I'm open to ServiceNow Developer, Application
+                            Developer, and ITSM-related opportunities. Whether
+                            you're looking to discuss a project, collaboration,
+                            or a potential role, feel free to reach out.
                         </p>
 
                         <div className="flex gap-4">

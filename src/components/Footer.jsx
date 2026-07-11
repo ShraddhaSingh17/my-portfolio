@@ -4,7 +4,7 @@ function Footer() {
             <h3 className="text-xl font-semibold mb-2">Shraddha Singh</h3>
 
             <p className="text-gray-500 text-sm">
-                Frontend Developer | Full Stack Developer (Frontend-Focused)
+                ServiceNow Developer | ITSM
             </p>
 
             <p className="text-gray-600 text-xs mt-4">

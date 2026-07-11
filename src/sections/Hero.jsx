@@ -18,30 +18,30 @@ function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1 }}>
                     <p className="text-cyan-400 text-lg mb-4">
-                        Frontend Developer | Full Stack Developer
-                        (Frontend-Focused)
+                        ServiceNow Developer | Full-Stack Developer
                     </p>
 
-                    <h1 className="text-5xl md:text-7xl font-bold leading-tight">
-                        Building Modern
+                    <h1 className="text-3xl md:text-5xl font-bold leading-tight">
+                        Building Enterprise
                         <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">
-                            Web Experiences
+                            ServiceNow Solutions & Modern Web Apps
                         </span>
                     </h1>
 
                     <p className="text-gray-400 mt-6 text-lg max-w-xl leading-relaxed">
-                        I’m a frontend developer building modern, responsive web
-                        applications using React, Tailwind, and JavaScript. I
-                        also have full-stack project experience with PHP and
-                        MySQL and am continuously exploring backend development
-                        and ServiceNow.
+                        I’m a ServiceNow Developer with hands-on experience in
+                        System Administration, Application Development, Flow
+                        Designer, scripting, and enterprise application
+                        development. I also build full-stack web applications
+                        using React, PHP, MySQL, and Tailwind CSS, combining
+                        modern web technologies with ITSM solutions.
                     </p>
 
                     <div className="flex gap-5 mt-8">
                         <a
                             href="#projects"
                             className="px-8 py-4 rounded-full bg-cyan-500 hover:bg-cyan-400 transition duration-300">
-                            View Projects
+                            Explore Projects
                         </a>
 
                         <a

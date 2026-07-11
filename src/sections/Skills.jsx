@@ -3,22 +3,48 @@ import { motion } from "framer-motion";
 function Skills() {
     const skills = [
         {
-            title: "Frontend",
-            items: ["HTML", "CSS", "JavaScript", "React", "Tailwind"],
-        },
-        {
-            title: "Backend",
-            items: ["PHP", "MySQL", "Basic APIs"],
-        },
-        {
-            title: "Platform",
-            items: ["ServiceNow", "System Admin", "App Development"],
-        },
-        {
-            title: "Tools",
-            items: ["Git", "GitHub", "VS Code"],
-        },
-    ];
+        title: "ServiceNow",
+        items: [
+            "System Administration",
+            "Application Development",
+            "Flow Designer",
+            "App Engine Studio",
+            "Workflow Automation",
+            "Reports",
+            "REST Integrations",
+            "Playbooks",
+            "JavaScript",
+        ],
+    },
+    {
+        title: "Frontend",
+        items: [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Tailwind CSS",
+        ],
+    },
+    {
+        title: "Backend",
+        items: [
+            "PHP",
+            "MySQL",
+            "REST APIs",
+        ],
+    },
+    {
+        title: "Tools",
+        items: [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Postman",
+            "Figma",
+        ],
+    },
+];
 
     return (
         <section

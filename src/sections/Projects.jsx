@@ -6,28 +6,12 @@ function Projects() {
     const projects = [
         {
             title: "IT Help Desk Ticketing System",
-            desc: "Full-stack ticket management system with authentication, RBAC, SLA tracking, analytics, and admin dashboard.",
-            tech: ["React", "PHP", "MySQL", "Tailwind"],
+            desc: "Enterprise-style IT Help Desk application featuring authentication, role-based access control, ticket lifecycle management, comments, activity logs, analytics dashboard, and REST API integration using React, PHP, and MySQL.",
+            tech: ["React", "PHP", "MySQL", "Tailwind CSS", "REST API", "RBAC"],
             github: "https://github.com/ShraddhaSingh17/IT_HELPDESK_SYSTEM",
             live: "https://helpdesksystem.infinityfree.me",
             featured: true,
-        },
-        {
-            title: "Birthday Reminder App",
-            desc: "Responsive app to track birthdays and manage reminders.",
-            tech: ["HTML", "CSS", "JavaScript"],
-            github: "https://github.com/ShraddhaSingh17/frontend-projects/tree/master/birthday-reminder",
-            live: "https://abirthdayreminder.netlify.app/",
-            featured: false,
-        },
-        {
-            title: "Daily Quote App",
-            desc: "Displays motivational quotes with a clean UI and API-based updates.",
-            tech: ["React", "Tailwind"],
-            github: "https://github.com/ShraddhaSingh17/frontend-projects/tree/master/daily-quote-app",
-            live: "https://dailymotivationalquotes.netlify.app/",
-            featured: false,
-        },
+        }
     ];
 
     return (
@@ -55,7 +39,7 @@ function Projects() {
                             className={`p-6 rounded-2xl border transition group ${
                                 project.featured
                                     ? "border-cyan-400 bg-white/5 shadow-[0_0_25px_rgba(34,211,238,0.15)]"
-                                    : "border-white/10 bg-white/5 hover:border-cyan-400"
+                                    : "border-white/10 bg-white/5 hover:border-green-400"
                             }`}>
                             {project.featured && (
                                 <span className="text-xs text-cyan-400 font-semibold">

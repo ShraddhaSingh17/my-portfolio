@@ -18,32 +18,33 @@ function About() {
                     </h2>
 
                     <p className="text-gray-400 text-lg leading-relaxed mb-6">
-                        I am a frontend developer focused on building clean,
-                        responsive, and user-friendly web applications. I work
-                        with React, Tailwind CSS, and JavaScript to create
-                        modern UI experiences with attention to performance and
-                        usability.
+                        I am a ServiceNow Developer with hands-on experience in
+                        System Administration and Application Development. I
+                        have worked with users, roles, groups, ACLs, forms,
+                        tables, Flow Designer, scripting, and custom application
+                        development to build and configure solutions on the
+                        ServiceNow platform.
                     </p>
 
                     <p className="text-gray-400 text-lg leading-relaxed mb-8">
-                        I also have hands-on experience with full-stack
-                        development using PHP and MySQL, including building an
-                        IT Help Desk Ticketing System with authentication,
-                        role-based access, and dashboard features. Alongside web
-                        development, I have experience working with the
-                        ServiceNow platform, including system administration and
-                        application development.
+                        In addition to ServiceNow, I have experience in
+                        full-stack web development using React, JavaScript, PHP,
+                        MySQL, and Tailwind CSS I enjoy building scalable
+                        enterprise solutions, automating business processes, and
+                        continuously expanding my expertise in the ServiceNow
+                        ecosystem while creating clean, efficient, and
+                        user-focused applications.
                     </p>
 
                     <div className="flex gap-4">
                         <div className="px-4 py-2 border border-white/10 rounded-lg">
-                            React
+                            Flow Designer
                         </div>
                         <div className="px-4 py-2 border border-white/10 rounded-lg">
-                            Tailwind
+                            AI System Administration
                         </div>
                         <div className="px-4 py-2 border border-white/10 rounded-lg">
-                            JavaScript
+                            AI Application Developmet
                         </div>
                     </div>
                 </motion.div>
@@ -56,20 +57,22 @@ function About() {
                     className="grid gap-6">
                     <div className="p-6 rounded-2xl border border-white/10 bg-white/5 hover:border-cyan-400 transition">
                         <h3 className="text-xl font-semibold mb-2">
-                            Frontend Developer
+                            ServiceNow Developer
                         </h3>
                         <p className="text-gray-400 text-sm">
-                            Building responsive UI with React & modern tools.
+                            Building enterprise applications, automating
+                            workflows, and developing solutions on the
+                            ServiceNow platform.
                         </p>
                     </div>
 
                     <div className="p-6 rounded-2xl border border-white/10 bg-white/5 hover:border-cyan-400 transition">
                         <h3 className="text-xl font-semibold mb-2">
-                            ServiceNow Developer
+                            Full-Stack Developer
                         </h3>
                         <p className="text-gray-400 text-sm">
-                            Experience in system admin & application
-                            development.
+                            Creating responsive web applications with React,
+                            PHP, MySQL, Tailwind CSS, and REST APIs.
                         </p>
                     </div>
 
